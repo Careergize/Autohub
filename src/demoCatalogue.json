@@ -1,0 +1,5330 @@
+{
+  "1": {
+    "sample": true,
+    "vehicles": [
+      {
+        "id": 1,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "ZXi \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 2,
+        "brand": "Hyundai",
+        "model": "i20",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "Sportz \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 3,
+        "brand": "Tata Motors",
+        "model": "Nexon",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2024",
+        "variant": "Creative \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 4,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - Manual \u00b7 1197 cc Z-Series Petrol \u00b7 Manual"
+      },
+      {
+        "id": 5,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - AGS \u00b7 1197 cc Z-Series Petrol \u00b7 AGS"
+      },
+      {
+        "id": 6,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2016",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 7,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2017",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 8,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2018",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 9,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2019",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 10,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2020",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      }
+    ],
+    "categories": [
+      "Transmission",
+      "Maintenance Service Parts",
+      "Filters",
+      "Windscreen Cleaning System",
+      "Accessories",
+      "Lighting",
+      "Control Cables",
+      "Brake System",
+      "Bearings",
+      "Clutch System",
+      "Electric Components",
+      "Engine",
+      "Engine Cooling System",
+      "Exhaust System",
+      "Air Conditioning",
+      "Fuel Supply System",
+      "Gaskets and Sealing Rings",
+      "Ignition and Glowplug System",
+      "Interior and comfort",
+      "Body",
+      "Oils and Fluids",
+      "Pipes and Hoses",
+      "Repair Kits",
+      "Sensors Relays and Control units",
+      "Steering",
+      "Suspension and Arms",
+      "Towbar Parts",
+      "Trims",
+      "Tyres and Alloys",
+      "Universal",
+      "Wheels",
+      "Belts Chains and Rollers",
+      "Workshop Consumables",
+      "Car Care and Detailing"
+    ],
+    "subcategories": [],
+    "parts": [
+      {
+        "id": 1,
+        "name": "Cylinder head cover",
+        "reference": "SAMPLE-001",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative upper cover for the sample engine assembly.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 2,
+        "name": "Cover gasket",
+        "reference": "SAMPLE-002",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative sealing gasket. Material and fitment require licensed source data.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 3,
+        "name": "Cylinder head",
+        "reference": "SAMPLE-003",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative cylinder head component for diagram interaction.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 4,
+        "name": "Retaining bolt",
+        "reference": "SAMPLE-004",
+        "subcategory_id": null,
+        "quantity": 8,
+        "description": "Illustrative fastener. Torque specifications are not supplied.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 5,
+        "name": "Engine block",
+        "reference": "SAMPLE-005",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative engine block. Not a service or repair diagram.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      }
+    ]
+  },
+  "2": {
+    "sample": true,
+    "vehicles": [
+      {
+        "id": 1,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "ZXi \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 2,
+        "brand": "Hyundai",
+        "model": "i20",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "Sportz \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 3,
+        "brand": "Tata Motors",
+        "model": "Nexon",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2024",
+        "variant": "Creative \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 4,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - Manual \u00b7 1197 cc Z-Series Petrol \u00b7 Manual"
+      },
+      {
+        "id": 5,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - AGS \u00b7 1197 cc Z-Series Petrol \u00b7 AGS"
+      },
+      {
+        "id": 6,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2016",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 7,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2017",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 8,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2018",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 9,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2019",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 10,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2020",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      }
+    ],
+    "categories": [
+      "Transmission",
+      "Maintenance Service Parts",
+      "Filters",
+      "Windscreen Cleaning System",
+      "Accessories",
+      "Lighting",
+      "Control Cables",
+      "Brake System",
+      "Bearings",
+      "Clutch System",
+      "Electric Components",
+      "Engine",
+      "Engine Cooling System",
+      "Exhaust System",
+      "Air Conditioning",
+      "Fuel Supply System",
+      "Gaskets and Sealing Rings",
+      "Ignition and Glowplug System",
+      "Interior and comfort",
+      "Body",
+      "Oils and Fluids",
+      "Pipes and Hoses",
+      "Repair Kits",
+      "Sensors Relays and Control units",
+      "Steering",
+      "Suspension and Arms",
+      "Towbar Parts",
+      "Trims",
+      "Tyres and Alloys",
+      "Universal",
+      "Wheels",
+      "Belts Chains and Rollers",
+      "Workshop Consumables",
+      "Car Care and Detailing"
+    ],
+    "subcategories": [],
+    "parts": [
+      {
+        "id": 6,
+        "name": "Cylinder head cover",
+        "reference": "SAMPLE-001",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative upper cover for the sample engine assembly.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 7,
+        "name": "Cover gasket",
+        "reference": "SAMPLE-002",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative sealing gasket. Material and fitment require licensed source data.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 8,
+        "name": "Cylinder head",
+        "reference": "SAMPLE-003",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative cylinder head component for diagram interaction.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 9,
+        "name": "Retaining bolt",
+        "reference": "SAMPLE-004",
+        "subcategory_id": null,
+        "quantity": 8,
+        "description": "Illustrative fastener. Torque specifications are not supplied.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 10,
+        "name": "Engine block",
+        "reference": "SAMPLE-005",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative engine block. Not a service or repair diagram.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      }
+    ]
+  },
+  "3": {
+    "sample": true,
+    "vehicles": [
+      {
+        "id": 1,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "ZXi \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 2,
+        "brand": "Hyundai",
+        "model": "i20",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "Sportz \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 3,
+        "brand": "Tata Motors",
+        "model": "Nexon",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2024",
+        "variant": "Creative \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 4,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - Manual \u00b7 1197 cc Z-Series Petrol \u00b7 Manual"
+      },
+      {
+        "id": 5,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - AGS \u00b7 1197 cc Z-Series Petrol \u00b7 AGS"
+      },
+      {
+        "id": 6,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2016",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 7,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2017",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 8,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2018",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 9,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2019",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 10,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2020",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      }
+    ],
+    "categories": [
+      "Transmission",
+      "Maintenance Service Parts",
+      "Filters",
+      "Windscreen Cleaning System",
+      "Accessories",
+      "Lighting",
+      "Control Cables",
+      "Brake System",
+      "Bearings",
+      "Clutch System",
+      "Electric Components",
+      "Engine",
+      "Engine Cooling System",
+      "Exhaust System",
+      "Air Conditioning",
+      "Fuel Supply System",
+      "Gaskets and Sealing Rings",
+      "Ignition and Glowplug System",
+      "Interior and comfort",
+      "Body",
+      "Oils and Fluids",
+      "Pipes and Hoses",
+      "Repair Kits",
+      "Sensors Relays and Control units",
+      "Steering",
+      "Suspension and Arms",
+      "Towbar Parts",
+      "Trims",
+      "Tyres and Alloys",
+      "Universal",
+      "Wheels",
+      "Belts Chains and Rollers",
+      "Workshop Consumables",
+      "Car Care and Detailing"
+    ],
+    "subcategories": [],
+    "parts": [
+      {
+        "id": 11,
+        "name": "Cylinder head cover",
+        "reference": "SAMPLE-001",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative upper cover for the sample engine assembly.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 12,
+        "name": "Cover gasket",
+        "reference": "SAMPLE-002",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative sealing gasket. Material and fitment require licensed source data.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 13,
+        "name": "Cylinder head",
+        "reference": "SAMPLE-003",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative cylinder head component for diagram interaction.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 14,
+        "name": "Retaining bolt",
+        "reference": "SAMPLE-004",
+        "subcategory_id": null,
+        "quantity": 8,
+        "description": "Illustrative fastener. Torque specifications are not supplied.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      },
+      {
+        "id": 15,
+        "name": "Engine block",
+        "reference": "SAMPLE-005",
+        "subcategory_id": null,
+        "quantity": 1,
+        "description": "Illustrative engine block. Not a service or repair diagram.",
+        "category": "Engine",
+        "verified": false,
+        "source": "Illustrative sample only; no verified fitment",
+        "sample": true
+      }
+    ]
+  },
+  "4": {
+    "sample": true,
+    "vehicles": [
+      {
+        "id": 1,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "ZXi \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 2,
+        "brand": "Hyundai",
+        "model": "i20",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "Sportz \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 3,
+        "brand": "Tata Motors",
+        "model": "Nexon",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2024",
+        "variant": "Creative \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 4,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - Manual \u00b7 1197 cc Z-Series Petrol \u00b7 Manual"
+      },
+      {
+        "id": 5,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - AGS \u00b7 1197 cc Z-Series Petrol \u00b7 AGS"
+      },
+      {
+        "id": 6,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2016",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 7,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2017",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 8,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2018",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 9,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2019",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 10,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2020",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      }
+    ],
+    "categories": [
+      "Transmission",
+      "Maintenance Service Parts",
+      "Filters",
+      "Windscreen Cleaning System",
+      "Accessories",
+      "Lighting",
+      "Control Cables",
+      "Brake System",
+      "Bearings",
+      "Clutch System",
+      "Electric Components",
+      "Engine",
+      "Engine Cooling System",
+      "Exhaust System",
+      "Air Conditioning",
+      "Fuel Supply System",
+      "Gaskets and Sealing Rings",
+      "Ignition and Glowplug System",
+      "Interior and comfort",
+      "Body",
+      "Oils and Fluids",
+      "Pipes and Hoses",
+      "Repair Kits",
+      "Sensors Relays and Control units",
+      "Steering",
+      "Suspension and Arms",
+      "Towbar Parts",
+      "Trims",
+      "Tyres and Alloys",
+      "Universal",
+      "Wheels",
+      "Belts Chains and Rollers",
+      "Workshop Consumables",
+      "Car Care and Detailing"
+    ],
+    "subcategories": [],
+    "parts": []
+  },
+  "5": {
+    "sample": true,
+    "vehicles": [
+      {
+        "id": 1,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "ZXi \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 2,
+        "brand": "Hyundai",
+        "model": "i20",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "Sportz \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 3,
+        "brand": "Tata Motors",
+        "model": "Nexon",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2024",
+        "variant": "Creative \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 4,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - Manual \u00b7 1197 cc Z-Series Petrol \u00b7 Manual"
+      },
+      {
+        "id": 5,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - AGS \u00b7 1197 cc Z-Series Petrol \u00b7 AGS"
+      },
+      {
+        "id": 6,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2016",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 7,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2017",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 8,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2018",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 9,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2019",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 10,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2020",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      }
+    ],
+    "categories": [
+      "Transmission",
+      "Maintenance Service Parts",
+      "Filters",
+      "Windscreen Cleaning System",
+      "Accessories",
+      "Lighting",
+      "Control Cables",
+      "Brake System",
+      "Bearings",
+      "Clutch System",
+      "Electric Components",
+      "Engine",
+      "Engine Cooling System",
+      "Exhaust System",
+      "Air Conditioning",
+      "Fuel Supply System",
+      "Gaskets and Sealing Rings",
+      "Ignition and Glowplug System",
+      "Interior and comfort",
+      "Body",
+      "Oils and Fluids",
+      "Pipes and Hoses",
+      "Repair Kits",
+      "Sensors Relays and Control units",
+      "Steering",
+      "Suspension and Arms",
+      "Towbar Parts",
+      "Trims",
+      "Tyres and Alloys",
+      "Universal",
+      "Wheels",
+      "Belts Chains and Rollers",
+      "Workshop Consumables",
+      "Car Care and Detailing"
+    ],
+    "subcategories": [],
+    "parts": []
+  },
+  "6": {
+    "sample": true,
+    "vehicles": [
+      {
+        "id": 1,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "ZXi \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 2,
+        "brand": "Hyundai",
+        "model": "i20",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "Sportz \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 3,
+        "brand": "Tata Motors",
+        "model": "Nexon",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2024",
+        "variant": "Creative \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 4,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - Manual \u00b7 1197 cc Z-Series Petrol \u00b7 Manual"
+      },
+      {
+        "id": 5,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - AGS \u00b7 1197 cc Z-Series Petrol \u00b7 AGS"
+      },
+      {
+        "id": 6,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2016",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 7,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2017",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 8,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2018",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 9,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2019",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 10,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2020",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      }
+    ],
+    "categories": [
+      "Transmission",
+      "Maintenance Service Parts",
+      "Filters",
+      "Windscreen Cleaning System",
+      "Accessories",
+      "Lighting",
+      "Control Cables",
+      "Brake System",
+      "Bearings",
+      "Clutch System",
+      "Electric Components",
+      "Engine",
+      "Engine Cooling System",
+      "Exhaust System",
+      "Air Conditioning",
+      "Fuel Supply System",
+      "Gaskets and Sealing Rings",
+      "Ignition and Glowplug System",
+      "Interior and comfort",
+      "Body",
+      "Oils and Fluids",
+      "Pipes and Hoses",
+      "Repair Kits",
+      "Sensors Relays and Control units",
+      "Steering",
+      "Suspension and Arms",
+      "Towbar Parts",
+      "Trims",
+      "Tyres and Alloys",
+      "Universal",
+      "Wheels",
+      "Belts Chains and Rollers",
+      "Workshop Consumables",
+      "Car Care and Detailing"
+    ],
+    "subcategories": [
+      {
+        "id": 1,
+        "name": "Accessory Kit Brake Pads",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 2,
+        "name": "Accessory Kit Brake Shoes",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 3,
+        "name": "Anti Lock Braking System",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 4,
+        "name": "Brake Booster",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 5,
+        "name": "Brake Cable",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 6,
+        "name": "Brake Caliper",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 7,
+        "name": "Brake Caliper Piston",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 8,
+        "name": "Brake Caliper Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 9,
+        "name": "Brake Cleaner Spray",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 10,
+        "name": "Brake Disc",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 11,
+        "name": "Brake Disc Back plate",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 12,
+        "name": "Brake Disc Bolt",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 13,
+        "name": "Brake Drum Back Plate",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 14,
+        "name": "Brake Fluid",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 15,
+        "name": "Brake Fluid Reservoir",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 16,
+        "name": "Brake Hose",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 17,
+        "name": "Brake Hose Connector",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 18,
+        "name": "Brake Light Switch",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 19,
+        "name": "Brake Master Cylinder",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 20,
+        "name": "Brake Master Cylinder Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 21,
+        "name": "Brake Pads",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 22,
+        "name": "Brake Pad Wear Sensor",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 23,
+        "name": "Brake Pedal",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 24,
+        "name": "Brake Pipe",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 25,
+        "name": "Brake Power Regulator",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 26,
+        "name": "Brake Proportioning Valve",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 27,
+        "name": "Brake Shoe Lining",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 28,
+        "name": "Brake Shoes",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 29,
+        "name": "Brake System Bracket",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 30,
+        "name": "Caliper Bracket",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 31,
+        "name": "Drum Brake",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 32,
+        "name": "Drum Brake Adjuster",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 33,
+        "name": "Handbrake",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 34,
+        "name": "Handbrake Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 35,
+        "name": "Handbrake Warning Light Switch",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 36,
+        "name": "Vacuum Hose",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 37,
+        "name": "Vacuum Pump",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 38,
+        "name": "Wheel Brake Cylinder",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 39,
+        "name": "Wheel Brake Cylinder Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      }
+    ],
+    "parts": [
+      {
+        "id": 10001,
+        "name": "Accessory Kit Brake Pads",
+        "reference": "DEMO-BRAKE-001",
+        "subcategory_id": 1,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10002,
+        "name": "Accessory Kit Brake Shoes",
+        "reference": "DEMO-BRAKE-002",
+        "subcategory_id": 2,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10003,
+        "name": "Anti Lock Braking System",
+        "reference": "DEMO-BRAKE-003",
+        "subcategory_id": 3,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10004,
+        "name": "Brake Booster",
+        "reference": "DEMO-BRAKE-004",
+        "subcategory_id": 4,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10005,
+        "name": "Brake Cable",
+        "reference": "DEMO-BRAKE-005",
+        "subcategory_id": 5,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10006,
+        "name": "Brake Caliper",
+        "reference": "DEMO-BRAKE-006",
+        "subcategory_id": 6,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10007,
+        "name": "Brake Caliper Piston",
+        "reference": "DEMO-BRAKE-007",
+        "subcategory_id": 7,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10008,
+        "name": "Brake Caliper Repair Kit",
+        "reference": "DEMO-BRAKE-008",
+        "subcategory_id": 8,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10009,
+        "name": "Brake Cleaner Spray",
+        "reference": "DEMO-BRAKE-009",
+        "subcategory_id": 9,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10010,
+        "name": "Brake Disc",
+        "reference": "DEMO-BRAKE-010",
+        "subcategory_id": 10,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10011,
+        "name": "Brake Disc Back plate",
+        "reference": "DEMO-BRAKE-011",
+        "subcategory_id": 11,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10012,
+        "name": "Brake Disc Bolt",
+        "reference": "DEMO-BRAKE-012",
+        "subcategory_id": 12,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10013,
+        "name": "Brake Drum Back Plate",
+        "reference": "DEMO-BRAKE-013",
+        "subcategory_id": 13,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10014,
+        "name": "Brake Fluid",
+        "reference": "DEMO-BRAKE-014",
+        "subcategory_id": 14,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10015,
+        "name": "Brake Fluid Reservoir",
+        "reference": "DEMO-BRAKE-015",
+        "subcategory_id": 15,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10016,
+        "name": "Brake Hose",
+        "reference": "DEMO-BRAKE-016",
+        "subcategory_id": 16,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10017,
+        "name": "Brake Hose Connector",
+        "reference": "DEMO-BRAKE-017",
+        "subcategory_id": 17,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10018,
+        "name": "Brake Light Switch",
+        "reference": "DEMO-BRAKE-018",
+        "subcategory_id": 18,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10019,
+        "name": "Brake Master Cylinder",
+        "reference": "DEMO-BRAKE-019",
+        "subcategory_id": 19,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10020,
+        "name": "Brake Master Cylinder Repair Kit",
+        "reference": "DEMO-BRAKE-020",
+        "subcategory_id": 20,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10021,
+        "name": "Brake Pads",
+        "reference": "DEMO-BRAKE-021",
+        "subcategory_id": 21,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10022,
+        "name": "Brake Pad Wear Sensor",
+        "reference": "DEMO-BRAKE-022",
+        "subcategory_id": 22,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10023,
+        "name": "Brake Pedal",
+        "reference": "DEMO-BRAKE-023",
+        "subcategory_id": 23,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10024,
+        "name": "Brake Pipe",
+        "reference": "DEMO-BRAKE-024",
+        "subcategory_id": 24,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10025,
+        "name": "Brake Power Regulator",
+        "reference": "DEMO-BRAKE-025",
+        "subcategory_id": 25,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10026,
+        "name": "Brake Proportioning Valve",
+        "reference": "DEMO-BRAKE-026",
+        "subcategory_id": 26,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10027,
+        "name": "Brake Shoe Lining",
+        "reference": "DEMO-BRAKE-027",
+        "subcategory_id": 27,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10028,
+        "name": "Brake Shoes",
+        "reference": "DEMO-BRAKE-028",
+        "subcategory_id": 28,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10029,
+        "name": "Brake System Bracket",
+        "reference": "DEMO-BRAKE-029",
+        "subcategory_id": 29,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10030,
+        "name": "Caliper Bracket",
+        "reference": "DEMO-BRAKE-030",
+        "subcategory_id": 30,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10031,
+        "name": "Drum Brake",
+        "reference": "DEMO-BRAKE-031",
+        "subcategory_id": 31,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10032,
+        "name": "Drum Brake Adjuster",
+        "reference": "DEMO-BRAKE-032",
+        "subcategory_id": 32,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10033,
+        "name": "Handbrake",
+        "reference": "DEMO-BRAKE-033",
+        "subcategory_id": 33,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10034,
+        "name": "Handbrake Repair Kit",
+        "reference": "DEMO-BRAKE-034",
+        "subcategory_id": 34,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10035,
+        "name": "Handbrake Warning Light Switch",
+        "reference": "DEMO-BRAKE-035",
+        "subcategory_id": 35,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10036,
+        "name": "Vacuum Hose",
+        "reference": "DEMO-BRAKE-036",
+        "subcategory_id": 36,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10037,
+        "name": "Vacuum Pump",
+        "reference": "DEMO-BRAKE-037",
+        "subcategory_id": 37,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10038,
+        "name": "Wheel Brake Cylinder",
+        "reference": "DEMO-BRAKE-038",
+        "subcategory_id": 38,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10039,
+        "name": "Wheel Brake Cylinder Repair Kit",
+        "reference": "DEMO-BRAKE-039",
+        "subcategory_id": 39,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      }
+    ]
+  },
+  "7": {
+    "sample": true,
+    "vehicles": [
+      {
+        "id": 1,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "ZXi \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 2,
+        "brand": "Hyundai",
+        "model": "i20",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "Sportz \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 3,
+        "brand": "Tata Motors",
+        "model": "Nexon",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2024",
+        "variant": "Creative \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 4,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - Manual \u00b7 1197 cc Z-Series Petrol \u00b7 Manual"
+      },
+      {
+        "id": 5,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - AGS \u00b7 1197 cc Z-Series Petrol \u00b7 AGS"
+      },
+      {
+        "id": 6,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2016",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 7,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2017",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 8,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2018",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 9,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2019",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 10,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2020",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      }
+    ],
+    "categories": [
+      "Transmission",
+      "Maintenance Service Parts",
+      "Filters",
+      "Windscreen Cleaning System",
+      "Accessories",
+      "Lighting",
+      "Control Cables",
+      "Brake System",
+      "Bearings",
+      "Clutch System",
+      "Electric Components",
+      "Engine",
+      "Engine Cooling System",
+      "Exhaust System",
+      "Air Conditioning",
+      "Fuel Supply System",
+      "Gaskets and Sealing Rings",
+      "Ignition and Glowplug System",
+      "Interior and comfort",
+      "Body",
+      "Oils and Fluids",
+      "Pipes and Hoses",
+      "Repair Kits",
+      "Sensors Relays and Control units",
+      "Steering",
+      "Suspension and Arms",
+      "Towbar Parts",
+      "Trims",
+      "Tyres and Alloys",
+      "Universal",
+      "Wheels",
+      "Belts Chains and Rollers",
+      "Workshop Consumables",
+      "Car Care and Detailing"
+    ],
+    "subcategories": [
+      {
+        "id": 1,
+        "name": "Accessory Kit Brake Pads",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 2,
+        "name": "Accessory Kit Brake Shoes",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 3,
+        "name": "Anti Lock Braking System",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 4,
+        "name": "Brake Booster",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 5,
+        "name": "Brake Cable",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 6,
+        "name": "Brake Caliper",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 7,
+        "name": "Brake Caliper Piston",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 8,
+        "name": "Brake Caliper Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 9,
+        "name": "Brake Cleaner Spray",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 10,
+        "name": "Brake Disc",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 11,
+        "name": "Brake Disc Back plate",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 12,
+        "name": "Brake Disc Bolt",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 13,
+        "name": "Brake Drum Back Plate",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 14,
+        "name": "Brake Fluid",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 15,
+        "name": "Brake Fluid Reservoir",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 16,
+        "name": "Brake Hose",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 17,
+        "name": "Brake Hose Connector",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 18,
+        "name": "Brake Light Switch",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 19,
+        "name": "Brake Master Cylinder",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 20,
+        "name": "Brake Master Cylinder Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 21,
+        "name": "Brake Pads",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 22,
+        "name": "Brake Pad Wear Sensor",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 23,
+        "name": "Brake Pedal",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 24,
+        "name": "Brake Pipe",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 25,
+        "name": "Brake Power Regulator",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 26,
+        "name": "Brake Proportioning Valve",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 27,
+        "name": "Brake Shoe Lining",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 28,
+        "name": "Brake Shoes",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 29,
+        "name": "Brake System Bracket",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 30,
+        "name": "Caliper Bracket",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 31,
+        "name": "Drum Brake",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 32,
+        "name": "Drum Brake Adjuster",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 33,
+        "name": "Handbrake",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 34,
+        "name": "Handbrake Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 35,
+        "name": "Handbrake Warning Light Switch",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 36,
+        "name": "Vacuum Hose",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 37,
+        "name": "Vacuum Pump",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 38,
+        "name": "Wheel Brake Cylinder",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 39,
+        "name": "Wheel Brake Cylinder Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      }
+    ],
+    "parts": [
+      {
+        "id": 10001,
+        "name": "Accessory Kit Brake Pads",
+        "reference": "DEMO-BRAKE-001",
+        "subcategory_id": 1,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10002,
+        "name": "Accessory Kit Brake Shoes",
+        "reference": "DEMO-BRAKE-002",
+        "subcategory_id": 2,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10003,
+        "name": "Anti Lock Braking System",
+        "reference": "DEMO-BRAKE-003",
+        "subcategory_id": 3,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10004,
+        "name": "Brake Booster",
+        "reference": "DEMO-BRAKE-004",
+        "subcategory_id": 4,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10005,
+        "name": "Brake Cable",
+        "reference": "DEMO-BRAKE-005",
+        "subcategory_id": 5,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10006,
+        "name": "Brake Caliper",
+        "reference": "DEMO-BRAKE-006",
+        "subcategory_id": 6,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10007,
+        "name": "Brake Caliper Piston",
+        "reference": "DEMO-BRAKE-007",
+        "subcategory_id": 7,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10008,
+        "name": "Brake Caliper Repair Kit",
+        "reference": "DEMO-BRAKE-008",
+        "subcategory_id": 8,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10009,
+        "name": "Brake Cleaner Spray",
+        "reference": "DEMO-BRAKE-009",
+        "subcategory_id": 9,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10010,
+        "name": "Brake Disc",
+        "reference": "DEMO-BRAKE-010",
+        "subcategory_id": 10,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10011,
+        "name": "Brake Disc Back plate",
+        "reference": "DEMO-BRAKE-011",
+        "subcategory_id": 11,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10012,
+        "name": "Brake Disc Bolt",
+        "reference": "DEMO-BRAKE-012",
+        "subcategory_id": 12,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10013,
+        "name": "Brake Drum Back Plate",
+        "reference": "DEMO-BRAKE-013",
+        "subcategory_id": 13,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10014,
+        "name": "Brake Fluid",
+        "reference": "DEMO-BRAKE-014",
+        "subcategory_id": 14,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10015,
+        "name": "Brake Fluid Reservoir",
+        "reference": "DEMO-BRAKE-015",
+        "subcategory_id": 15,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10016,
+        "name": "Brake Hose",
+        "reference": "DEMO-BRAKE-016",
+        "subcategory_id": 16,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10017,
+        "name": "Brake Hose Connector",
+        "reference": "DEMO-BRAKE-017",
+        "subcategory_id": 17,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10018,
+        "name": "Brake Light Switch",
+        "reference": "DEMO-BRAKE-018",
+        "subcategory_id": 18,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10019,
+        "name": "Brake Master Cylinder",
+        "reference": "DEMO-BRAKE-019",
+        "subcategory_id": 19,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10020,
+        "name": "Brake Master Cylinder Repair Kit",
+        "reference": "DEMO-BRAKE-020",
+        "subcategory_id": 20,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10021,
+        "name": "Brake Pads",
+        "reference": "DEMO-BRAKE-021",
+        "subcategory_id": 21,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10022,
+        "name": "Brake Pad Wear Sensor",
+        "reference": "DEMO-BRAKE-022",
+        "subcategory_id": 22,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10023,
+        "name": "Brake Pedal",
+        "reference": "DEMO-BRAKE-023",
+        "subcategory_id": 23,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10024,
+        "name": "Brake Pipe",
+        "reference": "DEMO-BRAKE-024",
+        "subcategory_id": 24,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10025,
+        "name": "Brake Power Regulator",
+        "reference": "DEMO-BRAKE-025",
+        "subcategory_id": 25,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10026,
+        "name": "Brake Proportioning Valve",
+        "reference": "DEMO-BRAKE-026",
+        "subcategory_id": 26,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10027,
+        "name": "Brake Shoe Lining",
+        "reference": "DEMO-BRAKE-027",
+        "subcategory_id": 27,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10028,
+        "name": "Brake Shoes",
+        "reference": "DEMO-BRAKE-028",
+        "subcategory_id": 28,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10029,
+        "name": "Brake System Bracket",
+        "reference": "DEMO-BRAKE-029",
+        "subcategory_id": 29,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10030,
+        "name": "Caliper Bracket",
+        "reference": "DEMO-BRAKE-030",
+        "subcategory_id": 30,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10031,
+        "name": "Drum Brake",
+        "reference": "DEMO-BRAKE-031",
+        "subcategory_id": 31,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10032,
+        "name": "Drum Brake Adjuster",
+        "reference": "DEMO-BRAKE-032",
+        "subcategory_id": 32,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10033,
+        "name": "Handbrake",
+        "reference": "DEMO-BRAKE-033",
+        "subcategory_id": 33,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10034,
+        "name": "Handbrake Repair Kit",
+        "reference": "DEMO-BRAKE-034",
+        "subcategory_id": 34,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10035,
+        "name": "Handbrake Warning Light Switch",
+        "reference": "DEMO-BRAKE-035",
+        "subcategory_id": 35,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10036,
+        "name": "Vacuum Hose",
+        "reference": "DEMO-BRAKE-036",
+        "subcategory_id": 36,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10037,
+        "name": "Vacuum Pump",
+        "reference": "DEMO-BRAKE-037",
+        "subcategory_id": 37,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10038,
+        "name": "Wheel Brake Cylinder",
+        "reference": "DEMO-BRAKE-038",
+        "subcategory_id": 38,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10039,
+        "name": "Wheel Brake Cylinder Repair Kit",
+        "reference": "DEMO-BRAKE-039",
+        "subcategory_id": 39,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      }
+    ]
+  },
+  "8": {
+    "sample": true,
+    "vehicles": [
+      {
+        "id": 1,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "ZXi \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 2,
+        "brand": "Hyundai",
+        "model": "i20",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "Sportz \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 3,
+        "brand": "Tata Motors",
+        "model": "Nexon",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2024",
+        "variant": "Creative \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 4,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - Manual \u00b7 1197 cc Z-Series Petrol \u00b7 Manual"
+      },
+      {
+        "id": 5,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - AGS \u00b7 1197 cc Z-Series Petrol \u00b7 AGS"
+      },
+      {
+        "id": 6,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2016",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 7,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2017",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 8,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2018",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 9,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2019",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 10,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2020",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      }
+    ],
+    "categories": [
+      "Transmission",
+      "Maintenance Service Parts",
+      "Filters",
+      "Windscreen Cleaning System",
+      "Accessories",
+      "Lighting",
+      "Control Cables",
+      "Brake System",
+      "Bearings",
+      "Clutch System",
+      "Electric Components",
+      "Engine",
+      "Engine Cooling System",
+      "Exhaust System",
+      "Air Conditioning",
+      "Fuel Supply System",
+      "Gaskets and Sealing Rings",
+      "Ignition and Glowplug System",
+      "Interior and comfort",
+      "Body",
+      "Oils and Fluids",
+      "Pipes and Hoses",
+      "Repair Kits",
+      "Sensors Relays and Control units",
+      "Steering",
+      "Suspension and Arms",
+      "Towbar Parts",
+      "Trims",
+      "Tyres and Alloys",
+      "Universal",
+      "Wheels",
+      "Belts Chains and Rollers",
+      "Workshop Consumables",
+      "Car Care and Detailing"
+    ],
+    "subcategories": [
+      {
+        "id": 1,
+        "name": "Accessory Kit Brake Pads",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 2,
+        "name": "Accessory Kit Brake Shoes",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 3,
+        "name": "Anti Lock Braking System",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 4,
+        "name": "Brake Booster",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 5,
+        "name": "Brake Cable",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 6,
+        "name": "Brake Caliper",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 7,
+        "name": "Brake Caliper Piston",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 8,
+        "name": "Brake Caliper Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 9,
+        "name": "Brake Cleaner Spray",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 10,
+        "name": "Brake Disc",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 11,
+        "name": "Brake Disc Back plate",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 12,
+        "name": "Brake Disc Bolt",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 13,
+        "name": "Brake Drum Back Plate",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 14,
+        "name": "Brake Fluid",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 15,
+        "name": "Brake Fluid Reservoir",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 16,
+        "name": "Brake Hose",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 17,
+        "name": "Brake Hose Connector",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 18,
+        "name": "Brake Light Switch",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 19,
+        "name": "Brake Master Cylinder",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 20,
+        "name": "Brake Master Cylinder Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 21,
+        "name": "Brake Pads",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 22,
+        "name": "Brake Pad Wear Sensor",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 23,
+        "name": "Brake Pedal",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 24,
+        "name": "Brake Pipe",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 25,
+        "name": "Brake Power Regulator",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 26,
+        "name": "Brake Proportioning Valve",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 27,
+        "name": "Brake Shoe Lining",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 28,
+        "name": "Brake Shoes",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 29,
+        "name": "Brake System Bracket",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 30,
+        "name": "Caliper Bracket",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 31,
+        "name": "Drum Brake",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 32,
+        "name": "Drum Brake Adjuster",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 33,
+        "name": "Handbrake",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 34,
+        "name": "Handbrake Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 35,
+        "name": "Handbrake Warning Light Switch",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 36,
+        "name": "Vacuum Hose",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 37,
+        "name": "Vacuum Pump",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 38,
+        "name": "Wheel Brake Cylinder",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 39,
+        "name": "Wheel Brake Cylinder Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      }
+    ],
+    "parts": [
+      {
+        "id": 10001,
+        "name": "Accessory Kit Brake Pads",
+        "reference": "DEMO-BRAKE-001",
+        "subcategory_id": 1,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10002,
+        "name": "Accessory Kit Brake Shoes",
+        "reference": "DEMO-BRAKE-002",
+        "subcategory_id": 2,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10003,
+        "name": "Anti Lock Braking System",
+        "reference": "DEMO-BRAKE-003",
+        "subcategory_id": 3,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10004,
+        "name": "Brake Booster",
+        "reference": "DEMO-BRAKE-004",
+        "subcategory_id": 4,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10005,
+        "name": "Brake Cable",
+        "reference": "DEMO-BRAKE-005",
+        "subcategory_id": 5,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10006,
+        "name": "Brake Caliper",
+        "reference": "DEMO-BRAKE-006",
+        "subcategory_id": 6,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10007,
+        "name": "Brake Caliper Piston",
+        "reference": "DEMO-BRAKE-007",
+        "subcategory_id": 7,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10008,
+        "name": "Brake Caliper Repair Kit",
+        "reference": "DEMO-BRAKE-008",
+        "subcategory_id": 8,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10009,
+        "name": "Brake Cleaner Spray",
+        "reference": "DEMO-BRAKE-009",
+        "subcategory_id": 9,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10010,
+        "name": "Brake Disc",
+        "reference": "DEMO-BRAKE-010",
+        "subcategory_id": 10,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10011,
+        "name": "Brake Disc Back plate",
+        "reference": "DEMO-BRAKE-011",
+        "subcategory_id": 11,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10012,
+        "name": "Brake Disc Bolt",
+        "reference": "DEMO-BRAKE-012",
+        "subcategory_id": 12,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10013,
+        "name": "Brake Drum Back Plate",
+        "reference": "DEMO-BRAKE-013",
+        "subcategory_id": 13,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10014,
+        "name": "Brake Fluid",
+        "reference": "DEMO-BRAKE-014",
+        "subcategory_id": 14,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10015,
+        "name": "Brake Fluid Reservoir",
+        "reference": "DEMO-BRAKE-015",
+        "subcategory_id": 15,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10016,
+        "name": "Brake Hose",
+        "reference": "DEMO-BRAKE-016",
+        "subcategory_id": 16,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10017,
+        "name": "Brake Hose Connector",
+        "reference": "DEMO-BRAKE-017",
+        "subcategory_id": 17,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10018,
+        "name": "Brake Light Switch",
+        "reference": "DEMO-BRAKE-018",
+        "subcategory_id": 18,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10019,
+        "name": "Brake Master Cylinder",
+        "reference": "DEMO-BRAKE-019",
+        "subcategory_id": 19,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10020,
+        "name": "Brake Master Cylinder Repair Kit",
+        "reference": "DEMO-BRAKE-020",
+        "subcategory_id": 20,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10021,
+        "name": "Brake Pads",
+        "reference": "DEMO-BRAKE-021",
+        "subcategory_id": 21,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10022,
+        "name": "Brake Pad Wear Sensor",
+        "reference": "DEMO-BRAKE-022",
+        "subcategory_id": 22,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10023,
+        "name": "Brake Pedal",
+        "reference": "DEMO-BRAKE-023",
+        "subcategory_id": 23,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10024,
+        "name": "Brake Pipe",
+        "reference": "DEMO-BRAKE-024",
+        "subcategory_id": 24,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10025,
+        "name": "Brake Power Regulator",
+        "reference": "DEMO-BRAKE-025",
+        "subcategory_id": 25,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10026,
+        "name": "Brake Proportioning Valve",
+        "reference": "DEMO-BRAKE-026",
+        "subcategory_id": 26,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10027,
+        "name": "Brake Shoe Lining",
+        "reference": "DEMO-BRAKE-027",
+        "subcategory_id": 27,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10028,
+        "name": "Brake Shoes",
+        "reference": "DEMO-BRAKE-028",
+        "subcategory_id": 28,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10029,
+        "name": "Brake System Bracket",
+        "reference": "DEMO-BRAKE-029",
+        "subcategory_id": 29,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10030,
+        "name": "Caliper Bracket",
+        "reference": "DEMO-BRAKE-030",
+        "subcategory_id": 30,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10031,
+        "name": "Drum Brake",
+        "reference": "DEMO-BRAKE-031",
+        "subcategory_id": 31,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10032,
+        "name": "Drum Brake Adjuster",
+        "reference": "DEMO-BRAKE-032",
+        "subcategory_id": 32,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10033,
+        "name": "Handbrake",
+        "reference": "DEMO-BRAKE-033",
+        "subcategory_id": 33,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10034,
+        "name": "Handbrake Repair Kit",
+        "reference": "DEMO-BRAKE-034",
+        "subcategory_id": 34,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10035,
+        "name": "Handbrake Warning Light Switch",
+        "reference": "DEMO-BRAKE-035",
+        "subcategory_id": 35,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10036,
+        "name": "Vacuum Hose",
+        "reference": "DEMO-BRAKE-036",
+        "subcategory_id": 36,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10037,
+        "name": "Vacuum Pump",
+        "reference": "DEMO-BRAKE-037",
+        "subcategory_id": 37,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10038,
+        "name": "Wheel Brake Cylinder",
+        "reference": "DEMO-BRAKE-038",
+        "subcategory_id": 38,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10039,
+        "name": "Wheel Brake Cylinder Repair Kit",
+        "reference": "DEMO-BRAKE-039",
+        "subcategory_id": 39,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      }
+    ]
+  },
+  "9": {
+    "sample": true,
+    "vehicles": [
+      {
+        "id": 1,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "ZXi \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 2,
+        "brand": "Hyundai",
+        "model": "i20",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "Sportz \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 3,
+        "brand": "Tata Motors",
+        "model": "Nexon",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2024",
+        "variant": "Creative \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 4,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - Manual \u00b7 1197 cc Z-Series Petrol \u00b7 Manual"
+      },
+      {
+        "id": 5,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - AGS \u00b7 1197 cc Z-Series Petrol \u00b7 AGS"
+      },
+      {
+        "id": 6,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2016",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 7,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2017",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 8,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2018",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 9,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2019",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 10,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2020",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      }
+    ],
+    "categories": [
+      "Transmission",
+      "Maintenance Service Parts",
+      "Filters",
+      "Windscreen Cleaning System",
+      "Accessories",
+      "Lighting",
+      "Control Cables",
+      "Brake System",
+      "Bearings",
+      "Clutch System",
+      "Electric Components",
+      "Engine",
+      "Engine Cooling System",
+      "Exhaust System",
+      "Air Conditioning",
+      "Fuel Supply System",
+      "Gaskets and Sealing Rings",
+      "Ignition and Glowplug System",
+      "Interior and comfort",
+      "Body",
+      "Oils and Fluids",
+      "Pipes and Hoses",
+      "Repair Kits",
+      "Sensors Relays and Control units",
+      "Steering",
+      "Suspension and Arms",
+      "Towbar Parts",
+      "Trims",
+      "Tyres and Alloys",
+      "Universal",
+      "Wheels",
+      "Belts Chains and Rollers",
+      "Workshop Consumables",
+      "Car Care and Detailing"
+    ],
+    "subcategories": [
+      {
+        "id": 1,
+        "name": "Accessory Kit Brake Pads",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 2,
+        "name": "Accessory Kit Brake Shoes",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 3,
+        "name": "Anti Lock Braking System",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 4,
+        "name": "Brake Booster",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 5,
+        "name": "Brake Cable",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 6,
+        "name": "Brake Caliper",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 7,
+        "name": "Brake Caliper Piston",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 8,
+        "name": "Brake Caliper Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 9,
+        "name": "Brake Cleaner Spray",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 10,
+        "name": "Brake Disc",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 11,
+        "name": "Brake Disc Back plate",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 12,
+        "name": "Brake Disc Bolt",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 13,
+        "name": "Brake Drum Back Plate",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 14,
+        "name": "Brake Fluid",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 15,
+        "name": "Brake Fluid Reservoir",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 16,
+        "name": "Brake Hose",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 17,
+        "name": "Brake Hose Connector",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 18,
+        "name": "Brake Light Switch",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 19,
+        "name": "Brake Master Cylinder",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 20,
+        "name": "Brake Master Cylinder Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 21,
+        "name": "Brake Pads",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 22,
+        "name": "Brake Pad Wear Sensor",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 23,
+        "name": "Brake Pedal",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 24,
+        "name": "Brake Pipe",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 25,
+        "name": "Brake Power Regulator",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 26,
+        "name": "Brake Proportioning Valve",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 27,
+        "name": "Brake Shoe Lining",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 28,
+        "name": "Brake Shoes",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 29,
+        "name": "Brake System Bracket",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 30,
+        "name": "Caliper Bracket",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 31,
+        "name": "Drum Brake",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 32,
+        "name": "Drum Brake Adjuster",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 33,
+        "name": "Handbrake",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 34,
+        "name": "Handbrake Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 35,
+        "name": "Handbrake Warning Light Switch",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 36,
+        "name": "Vacuum Hose",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 37,
+        "name": "Vacuum Pump",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 38,
+        "name": "Wheel Brake Cylinder",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 39,
+        "name": "Wheel Brake Cylinder Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      }
+    ],
+    "parts": [
+      {
+        "id": 10001,
+        "name": "Accessory Kit Brake Pads",
+        "reference": "DEMO-BRAKE-001",
+        "subcategory_id": 1,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10002,
+        "name": "Accessory Kit Brake Shoes",
+        "reference": "DEMO-BRAKE-002",
+        "subcategory_id": 2,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10003,
+        "name": "Anti Lock Braking System",
+        "reference": "DEMO-BRAKE-003",
+        "subcategory_id": 3,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10004,
+        "name": "Brake Booster",
+        "reference": "DEMO-BRAKE-004",
+        "subcategory_id": 4,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10005,
+        "name": "Brake Cable",
+        "reference": "DEMO-BRAKE-005",
+        "subcategory_id": 5,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10006,
+        "name": "Brake Caliper",
+        "reference": "DEMO-BRAKE-006",
+        "subcategory_id": 6,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10007,
+        "name": "Brake Caliper Piston",
+        "reference": "DEMO-BRAKE-007",
+        "subcategory_id": 7,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10008,
+        "name": "Brake Caliper Repair Kit",
+        "reference": "DEMO-BRAKE-008",
+        "subcategory_id": 8,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10009,
+        "name": "Brake Cleaner Spray",
+        "reference": "DEMO-BRAKE-009",
+        "subcategory_id": 9,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10010,
+        "name": "Brake Disc",
+        "reference": "DEMO-BRAKE-010",
+        "subcategory_id": 10,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10011,
+        "name": "Brake Disc Back plate",
+        "reference": "DEMO-BRAKE-011",
+        "subcategory_id": 11,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10012,
+        "name": "Brake Disc Bolt",
+        "reference": "DEMO-BRAKE-012",
+        "subcategory_id": 12,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10013,
+        "name": "Brake Drum Back Plate",
+        "reference": "DEMO-BRAKE-013",
+        "subcategory_id": 13,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10014,
+        "name": "Brake Fluid",
+        "reference": "DEMO-BRAKE-014",
+        "subcategory_id": 14,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10015,
+        "name": "Brake Fluid Reservoir",
+        "reference": "DEMO-BRAKE-015",
+        "subcategory_id": 15,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10016,
+        "name": "Brake Hose",
+        "reference": "DEMO-BRAKE-016",
+        "subcategory_id": 16,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10017,
+        "name": "Brake Hose Connector",
+        "reference": "DEMO-BRAKE-017",
+        "subcategory_id": 17,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10018,
+        "name": "Brake Light Switch",
+        "reference": "DEMO-BRAKE-018",
+        "subcategory_id": 18,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10019,
+        "name": "Brake Master Cylinder",
+        "reference": "DEMO-BRAKE-019",
+        "subcategory_id": 19,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10020,
+        "name": "Brake Master Cylinder Repair Kit",
+        "reference": "DEMO-BRAKE-020",
+        "subcategory_id": 20,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10021,
+        "name": "Brake Pads",
+        "reference": "DEMO-BRAKE-021",
+        "subcategory_id": 21,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10022,
+        "name": "Brake Pad Wear Sensor",
+        "reference": "DEMO-BRAKE-022",
+        "subcategory_id": 22,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10023,
+        "name": "Brake Pedal",
+        "reference": "DEMO-BRAKE-023",
+        "subcategory_id": 23,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10024,
+        "name": "Brake Pipe",
+        "reference": "DEMO-BRAKE-024",
+        "subcategory_id": 24,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10025,
+        "name": "Brake Power Regulator",
+        "reference": "DEMO-BRAKE-025",
+        "subcategory_id": 25,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10026,
+        "name": "Brake Proportioning Valve",
+        "reference": "DEMO-BRAKE-026",
+        "subcategory_id": 26,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10027,
+        "name": "Brake Shoe Lining",
+        "reference": "DEMO-BRAKE-027",
+        "subcategory_id": 27,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10028,
+        "name": "Brake Shoes",
+        "reference": "DEMO-BRAKE-028",
+        "subcategory_id": 28,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10029,
+        "name": "Brake System Bracket",
+        "reference": "DEMO-BRAKE-029",
+        "subcategory_id": 29,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10030,
+        "name": "Caliper Bracket",
+        "reference": "DEMO-BRAKE-030",
+        "subcategory_id": 30,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10031,
+        "name": "Drum Brake",
+        "reference": "DEMO-BRAKE-031",
+        "subcategory_id": 31,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10032,
+        "name": "Drum Brake Adjuster",
+        "reference": "DEMO-BRAKE-032",
+        "subcategory_id": 32,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10033,
+        "name": "Handbrake",
+        "reference": "DEMO-BRAKE-033",
+        "subcategory_id": 33,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10034,
+        "name": "Handbrake Repair Kit",
+        "reference": "DEMO-BRAKE-034",
+        "subcategory_id": 34,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10035,
+        "name": "Handbrake Warning Light Switch",
+        "reference": "DEMO-BRAKE-035",
+        "subcategory_id": 35,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10036,
+        "name": "Vacuum Hose",
+        "reference": "DEMO-BRAKE-036",
+        "subcategory_id": 36,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10037,
+        "name": "Vacuum Pump",
+        "reference": "DEMO-BRAKE-037",
+        "subcategory_id": 37,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10038,
+        "name": "Wheel Brake Cylinder",
+        "reference": "DEMO-BRAKE-038",
+        "subcategory_id": 38,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10039,
+        "name": "Wheel Brake Cylinder Repair Kit",
+        "reference": "DEMO-BRAKE-039",
+        "subcategory_id": 39,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      }
+    ]
+  },
+  "10": {
+    "sample": true,
+    "vehicles": [
+      {
+        "id": 1,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "ZXi \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 2,
+        "brand": "Hyundai",
+        "model": "i20",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2023",
+        "variant": "Sportz \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 3,
+        "brand": "Tata Motors",
+        "model": "Nexon",
+        "sample": true,
+        "source_url": "",
+        "source_note": "",
+        "year": "2024",
+        "variant": "Creative \u00c2 \u00b7  1.2L Petrol \u00c2 \u00b7  Manual"
+      },
+      {
+        "id": 4,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - Manual \u00b7 1197 cc Z-Series Petrol \u00b7 Manual"
+      },
+      {
+        "id": 5,
+        "brand": "Maruti Suzuki",
+        "model": "Swift",
+        "sample": false,
+        "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2024/may/ms-launches-epic-new-swift-with-all-new-z-series-engine",
+        "source_note": "Indian-market launch, May 2024. Configuration-level record; trim and chassis applicability not established.",
+        "year": "2024",
+        "variant": "Fourth generation - AGS \u00b7 1197 cc Z-Series Petrol \u00b7 AGS"
+      },
+      {
+        "id": 6,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2016",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 7,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2017",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 8,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2018",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 9,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2019",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      },
+      {
+        "id": 10,
+        "brand": "Toyota",
+        "model": "Etios Platinum",
+        "sample": true,
+        "source_url": "https://boodmo.com/",
+        "source_note": "User-supplied reference: GD MT / 1.4L / Diesel / BS4 / 2016-2020. Not independently verified; no OEM part fitment established.",
+        "year": "2020",
+        "variant": "GD MT \u00b7 1.4L Diesel / BS4 \u00b7 Manual"
+      }
+    ],
+    "categories": [
+      "Transmission",
+      "Maintenance Service Parts",
+      "Filters",
+      "Windscreen Cleaning System",
+      "Accessories",
+      "Lighting",
+      "Control Cables",
+      "Brake System",
+      "Bearings",
+      "Clutch System",
+      "Electric Components",
+      "Engine",
+      "Engine Cooling System",
+      "Exhaust System",
+      "Air Conditioning",
+      "Fuel Supply System",
+      "Gaskets and Sealing Rings",
+      "Ignition and Glowplug System",
+      "Interior and comfort",
+      "Body",
+      "Oils and Fluids",
+      "Pipes and Hoses",
+      "Repair Kits",
+      "Sensors Relays and Control units",
+      "Steering",
+      "Suspension and Arms",
+      "Towbar Parts",
+      "Trims",
+      "Tyres and Alloys",
+      "Universal",
+      "Wheels",
+      "Belts Chains and Rollers",
+      "Workshop Consumables",
+      "Car Care and Detailing"
+    ],
+    "subcategories": [
+      {
+        "id": 1,
+        "name": "Accessory Kit Brake Pads",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 2,
+        "name": "Accessory Kit Brake Shoes",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 3,
+        "name": "Anti Lock Braking System",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 4,
+        "name": "Brake Booster",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 5,
+        "name": "Brake Cable",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 6,
+        "name": "Brake Caliper",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 7,
+        "name": "Brake Caliper Piston",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 8,
+        "name": "Brake Caliper Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 9,
+        "name": "Brake Cleaner Spray",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 10,
+        "name": "Brake Disc",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 11,
+        "name": "Brake Disc Back plate",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 12,
+        "name": "Brake Disc Bolt",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 13,
+        "name": "Brake Drum Back Plate",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 14,
+        "name": "Brake Fluid",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 15,
+        "name": "Brake Fluid Reservoir",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 16,
+        "name": "Brake Hose",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 17,
+        "name": "Brake Hose Connector",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 18,
+        "name": "Brake Light Switch",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 19,
+        "name": "Brake Master Cylinder",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 20,
+        "name": "Brake Master Cylinder Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 21,
+        "name": "Brake Pads",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 22,
+        "name": "Brake Pad Wear Sensor",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 23,
+        "name": "Brake Pedal",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 24,
+        "name": "Brake Pipe",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 25,
+        "name": "Brake Power Regulator",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 26,
+        "name": "Brake Proportioning Valve",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 27,
+        "name": "Brake Shoe Lining",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 28,
+        "name": "Brake Shoes",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 29,
+        "name": "Brake System Bracket",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 30,
+        "name": "Caliper Bracket",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 31,
+        "name": "Drum Brake",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 32,
+        "name": "Drum Brake Adjuster",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 33,
+        "name": "Handbrake",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 34,
+        "name": "Handbrake Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 35,
+        "name": "Handbrake Warning Light Switch",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 36,
+        "name": "Vacuum Hose",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 37,
+        "name": "Vacuum Pump",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 38,
+        "name": "Wheel Brake Cylinder",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      },
+      {
+        "id": 39,
+        "name": "Wheel Brake Cylinder Repair Kit",
+        "category": "Brake System",
+        "verified": false,
+        "source": "User-provided Boodmo screenshot and category list; unverified reference"
+      }
+    ],
+    "parts": [
+      {
+        "id": 10001,
+        "name": "Accessory Kit Brake Pads",
+        "reference": "DEMO-BRAKE-001",
+        "subcategory_id": 1,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10002,
+        "name": "Accessory Kit Brake Shoes",
+        "reference": "DEMO-BRAKE-002",
+        "subcategory_id": 2,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10003,
+        "name": "Anti Lock Braking System",
+        "reference": "DEMO-BRAKE-003",
+        "subcategory_id": 3,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10004,
+        "name": "Brake Booster",
+        "reference": "DEMO-BRAKE-004",
+        "subcategory_id": 4,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10005,
+        "name": "Brake Cable",
+        "reference": "DEMO-BRAKE-005",
+        "subcategory_id": 5,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10006,
+        "name": "Brake Caliper",
+        "reference": "DEMO-BRAKE-006",
+        "subcategory_id": 6,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10007,
+        "name": "Brake Caliper Piston",
+        "reference": "DEMO-BRAKE-007",
+        "subcategory_id": 7,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10008,
+        "name": "Brake Caliper Repair Kit",
+        "reference": "DEMO-BRAKE-008",
+        "subcategory_id": 8,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10009,
+        "name": "Brake Cleaner Spray",
+        "reference": "DEMO-BRAKE-009",
+        "subcategory_id": 9,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10010,
+        "name": "Brake Disc",
+        "reference": "DEMO-BRAKE-010",
+        "subcategory_id": 10,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10011,
+        "name": "Brake Disc Back plate",
+        "reference": "DEMO-BRAKE-011",
+        "subcategory_id": 11,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10012,
+        "name": "Brake Disc Bolt",
+        "reference": "DEMO-BRAKE-012",
+        "subcategory_id": 12,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10013,
+        "name": "Brake Drum Back Plate",
+        "reference": "DEMO-BRAKE-013",
+        "subcategory_id": 13,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10014,
+        "name": "Brake Fluid",
+        "reference": "DEMO-BRAKE-014",
+        "subcategory_id": 14,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10015,
+        "name": "Brake Fluid Reservoir",
+        "reference": "DEMO-BRAKE-015",
+        "subcategory_id": 15,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10016,
+        "name": "Brake Hose",
+        "reference": "DEMO-BRAKE-016",
+        "subcategory_id": 16,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10017,
+        "name": "Brake Hose Connector",
+        "reference": "DEMO-BRAKE-017",
+        "subcategory_id": 17,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10018,
+        "name": "Brake Light Switch",
+        "reference": "DEMO-BRAKE-018",
+        "subcategory_id": 18,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10019,
+        "name": "Brake Master Cylinder",
+        "reference": "DEMO-BRAKE-019",
+        "subcategory_id": 19,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10020,
+        "name": "Brake Master Cylinder Repair Kit",
+        "reference": "DEMO-BRAKE-020",
+        "subcategory_id": 20,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10021,
+        "name": "Brake Pads",
+        "reference": "DEMO-BRAKE-021",
+        "subcategory_id": 21,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10022,
+        "name": "Brake Pad Wear Sensor",
+        "reference": "DEMO-BRAKE-022",
+        "subcategory_id": 22,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10023,
+        "name": "Brake Pedal",
+        "reference": "DEMO-BRAKE-023",
+        "subcategory_id": 23,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10024,
+        "name": "Brake Pipe",
+        "reference": "DEMO-BRAKE-024",
+        "subcategory_id": 24,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10025,
+        "name": "Brake Power Regulator",
+        "reference": "DEMO-BRAKE-025",
+        "subcategory_id": 25,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10026,
+        "name": "Brake Proportioning Valve",
+        "reference": "DEMO-BRAKE-026",
+        "subcategory_id": 26,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10027,
+        "name": "Brake Shoe Lining",
+        "reference": "DEMO-BRAKE-027",
+        "subcategory_id": 27,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10028,
+        "name": "Brake Shoes",
+        "reference": "DEMO-BRAKE-028",
+        "subcategory_id": 28,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10029,
+        "name": "Brake System Bracket",
+        "reference": "DEMO-BRAKE-029",
+        "subcategory_id": 29,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10030,
+        "name": "Caliper Bracket",
+        "reference": "DEMO-BRAKE-030",
+        "subcategory_id": 30,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10031,
+        "name": "Drum Brake",
+        "reference": "DEMO-BRAKE-031",
+        "subcategory_id": 31,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10032,
+        "name": "Drum Brake Adjuster",
+        "reference": "DEMO-BRAKE-032",
+        "subcategory_id": 32,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10033,
+        "name": "Handbrake",
+        "reference": "DEMO-BRAKE-033",
+        "subcategory_id": 33,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10034,
+        "name": "Handbrake Repair Kit",
+        "reference": "DEMO-BRAKE-034",
+        "subcategory_id": 34,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10035,
+        "name": "Handbrake Warning Light Switch",
+        "reference": "DEMO-BRAKE-035",
+        "subcategory_id": 35,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10036,
+        "name": "Vacuum Hose",
+        "reference": "DEMO-BRAKE-036",
+        "subcategory_id": 36,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10037,
+        "name": "Vacuum Pump",
+        "reference": "DEMO-BRAKE-037",
+        "subcategory_id": 37,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10038,
+        "name": "Wheel Brake Cylinder",
+        "reference": "DEMO-BRAKE-038",
+        "subcategory_id": 38,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      },
+      {
+        "id": 10039,
+        "name": "Wheel Brake Cylinder Repair Kit",
+        "reference": "DEMO-BRAKE-039",
+        "subcategory_id": 39,
+        "quantity": 1,
+        "description": "Client demonstration component only. OEM reference, quantity and fitment require verification.",
+        "category": "Brake System",
+        "verified": false,
+        "source": "Static client demo",
+        "sample": true
+      }
+    ]
+  }
+}
